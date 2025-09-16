@@ -1,0 +1,42 @@
+# ---- Python build / cache ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+build/
+dist/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- IDE / OS ----
+.idea/           # PyCharm project settings
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- Environment & secrets ----
+.env            # if you use python-dotenv for QWEN/JAVA API keys
+.env.*          # e.g. .env.dev, .env.prod
+*.env
+
+# ---- Logs & runtime files ----
+*.log
+*.sqlite3
+*.db
+*.pid
+
+# ---- Test / coverage ----
+.coverage
+coverage.xml
+htmlcov/
+pytest_cache/
+.tox/
+.mypy_cache/
+.pytest_cache/
